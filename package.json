@@ -1,6 +1,6 @@
 {
   "name": "react-native-router-flux",
-  "version": "4.0.0-beta.16",
+  "version": "4.0.0-beta.17",
   "description": "React Native Router using Flux architecture",
   "repository": {
     "type": "git",
@@ -9,9 +9,9 @@
   "license": "ISC",
   "main": "dist/index.js",
   "scripts": {
-    "start": "node node_modules/react-native/local-cli/cli.js start",
+    "start": "node init && node node_modules/react-native/local-cli/cli.js start",
     "postinstall": "./node_modules/.bin/opencollective postinstall",
-    "build": "babel src -d dist --presets react-native-stage-0/decorator-support",
+    "build": "node init && babel src -d dist --presets react-native-stage-0/decorator-support",
     "eslint": "eslint src/ __tests__/",
     "test": "jest"
   },

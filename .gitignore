@@ -33,4 +33,4 @@ local.properties
 node_modules/
 *.log
 
-.vscode/
+config.bat
