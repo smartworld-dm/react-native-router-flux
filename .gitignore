@@ -33,5 +33,8 @@ local.properties
 node_modules/
 *.log
 
-.vscode/
 jsconfig.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
